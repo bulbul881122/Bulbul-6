@@ -1,0 +1,9 @@
+<!-- Bulbul's purple-to-emerald wash, used by the launcher icon and the Start widget. -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:type="radial" android:centerX="35" android:centerY="12" android:gradientRadius="83">
+    <item android:offset="0" android:color="#8B5CF6" />
+    <item android:offset="0.3" android:color="#7C3AED" />
+    <item android:offset="0.58" android:color="#5B21B6" />
+    <item android:offset="0.84" android:color="#047857" />
+    <item android:offset="1" android:color="#10B981" />
+</gradient>
